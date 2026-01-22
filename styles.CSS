@@ -1,0 +1,74 @@
+
+  /* 1. Custom Smooth Scrolling and Selection */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  ::selection {
+    background-color: rgba(37, 99, 235, 0.3);
+    color: inherit;
+  }
+
+  /* 2. Glassmorphism Utility */
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  /* 3. Modern Scrollbar Styling */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0b0f1a;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 10px;
+    border: 2px solid #0b0f1a;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2563eb;
+  }
+
+  /* 4. Section Heading Underline Animation */
+  h3::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 4px;
+    background: #2563eb;
+    margin: 12px auto 0;
+    border-radius: 2px;
+    transition: width 0.3s ease;
+  }
+  
+  section:hover h3::after {
+    width: 80px;
+  }
+
+  /* 5. Custom Box Model for Skills & Projects */
+  /*  */
+  .hover-lift {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+  }
+
+  /* 6. Form Input Glow */
+  input:focus, textarea:focus {
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+  }
+
+  /* 7. Image Glow Effect (for the About section) */
+  .group:hover img {
+    filter: brightness(1.1);
+  }

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chamnab Seat | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: '#2563eb',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style>
+    /* Smooth glass effect for the navbar */
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.7);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+    }
+    .dark .glass-nav {
+      background: rgba(17, 24, 39, 0.8);
+    }
+    /* Card hover lift effect */
+    .hover-lift {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-8px);
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-900 dark:bg-[#0b0f1a] dark:text-gray-100 transition-colors duration-300">
+
+<nav class="fixed top-0 w-full glass-nav shadow-sm z-50 border-b border-gray-200/50 dark:border-gray-800/50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <h1 class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-500 bg-clip-text text-transparent">Portfolio.</h1>
+
+    <ul class="hidden md:flex items-center space-x-2 font-semibold text-sm">
+  <li>
+    <a href="#home" class="px-5 py-2 rounded-full transition-all duration-300 hover:bg-blue-600/10 hover:text-blue-500 active:scale-95">
+      Home
+    </a>
+  </li>
+  <li>
+    <a href="#about" class="px-5 py-2 rounded-full transition-all duration-300 hover:bg-blue-600/10 hover:text-blue-500 active:scale-95">
+      About
+    </a>
+  </li>
+  <li>
+    <a href="#projects" class="px-5 py-2 rounded-full transition-all duration-300 hover:bg-blue-600/10 hover:text-blue-500 active:scale-95">
+      Projects
+    </a>
+  </li>
+  <li>
+    <a href="#skills" class="px-5 py-2 rounded-full transition-all duration-300 hover:bg-blue-600/10 hover:text-blue-500 active:scale-95">
+      Skills
+    </a>
+  </li>
+  <li>
+    <a href="#experience" class="px-5 py-2 rounded-full transition-all duration-300 hover:bg-blue-600/10 hover:text-blue-500 active:scale-95">
+      Experience
+    </a>
+  </li>
+  <li>
+    <a href="#contact" class="px-5 py-2 rounded-full transition-all duration-300 bg-blue-600 text-white hover:bg-blue-700 shadow-lg shadow-blue-600/20 active:scale-95 ml-4">
+      Contact
+    </a>
+  </li>
+</ul>
+
+    <div class="flex items-center space-x-4">
+      <button onclick="toggleDark()" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-all">
+        <span class="dark:hidden text-xl">🌙</span>
+        <span class="hidden dark:block text-xl">☀️</span>
+      </button>
+      <button onclick="toggleMenu()" class="md:hidden text-2xl">☰</button>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="hidden bg-white dark:bg-gray-900 border-t dark:border-gray-800">
+    <ul class="flex flex-col px-6 py-6 space-y-4 font-medium text-center">
+      <li><a href="#home" onclick="toggleMenu()" class="block py-2">Home</a></li>
+      <li><a href="#about" onclick="toggleMenu()" class="block py-2">About</a></li>
+      <li><a href="#projects" onclick="toggleMenu()" class="block py-2">Projects</a></li>
+      <li><a href="#skills" onclick="toggleMenu()" class="block py-2">Skills</a></li>
+      <li><a href="#experience" onclick="toggleMenu()" class="block py-2">Experience</a></li>
+      <li><a href="#contact" onclick="toggleMenu()" class="block py-2">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section id="home" class="min-h-screen flex items-center justify-center bg-[#0b0f1a] relative overflow-hidden">
+  <div class="absolute top-0 -left-10 w-72 h-72 bg-blue-600/20 rounded-full blur-[120px]"></div>
+  <div class="absolute bottom-0 -right-10 w-72 h-72 bg-indigo-600/20 rounded-full blur-[120px]"></div>
+  
+  <div class="text-center px-4 relative z-10">
+    <span class="inline-block px-4 py-1.5 mb-6 text-sm font-medium tracking-wider text-blue-400 uppercase bg-blue-400/10 rounded-full">Available for new projects</span>
+    <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight">Hi, I'm <span class="text-blue-500">Chamnab</span>.</h1>
+    <p class="text-lg md:text-xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+      A passionate Web Developer & Student focused on building clean, responsive, and modern user experiences.
+    </p>
+  
+  <div class="flex flex-col items-center mt-10">
+  
+  <div class="flex flex-col items-center mt-10">
+  
+  <div class="flex flex-col sm:flex-row justify-center gap-4 mb-10">
+    <a href="#projects" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-bold transition-all shadow-lg shadow-blue-600/20">
+      View My Work
+    </a>
+    <a href="#contact" class="bg-white/5 hover:bg-white/10 text-white border border-white/10 px-8 py-4 rounded-xl font-bold backdrop-blur-sm transition-all">
+      Contact Me
+    </a>
+  </div>
+
+  <div class="flex items-center justify-center gap-6">
+    <a href="https://github.com/seatchamnab-hub" target="_blank" 
+       class="w-12 h-12 flex items-center justify-center bg-white/5 border border-white/10 rounded-full hover:bg-blue-600/20 hover:border-blue-500/50 transition-all duration-300 group shadow-lg">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" 
+           class="w-6 h-6 opacity-60 group-hover:opacity-100 transition-opacity invert dark:invert-0" alt="GitHub">
+    </a>
+
+    <a href="https://facebook.com/seat.chmnab" target="_blank" 
+       class="w-12 h-12 flex items-center justify-center bg-white/5 border border-white/10 rounded-full hover:bg-blue-600/20 hover:border-blue-500/50 transition-all duration-300 group shadow-lg">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg" 
+           class="w-6 h-6 opacity-60 group-hover:opacity-100 transition-opacity" alt="Facebook">
+    </a>
+
+    <a href="https://t.me/seatchamnab" target="_blank" 
+       class="w-12 h-12 flex items-center justify-center bg-white/5 border border-white/10 rounded-full hover:bg-blue-600/20 hover:border-blue-500/50 transition-all duration-300 group shadow-lg">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" 
+           class="w-6 h-6 opacity-60 group-hover:opacity-100 transition-opacity" alt="Telegram">
+    </a>
+  </div>
+</div>
+</section>
+
+<section id="about" class="py-24 bg-white dark:bg-[#0b0f1a] transition-colors duration-500">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+    
+    <div class="relative group">
+      <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl blur opacity-20 group-hover:opacity-50 transition duration-1000"></div>
+      <img src="profile.jpg" class="relative rounded-2xl object-cover w-full h-[570px] shadow-2xl" alt="Profile">
+    </div>
+
+    <div>
+      <h2 class="text-sm font-bold tracking-[0.2em] text-blue-600 dark:text-blue-400 uppercase mb-4">The Journey</h2>
+      <h3 class="text-4xl font-bold mb-6 text-slate-900 dark:text-white">About Me</h3>
+      
+      <p class="text-slate-600 dark:text-slate-400 text-lg leading-relaxed mb-8">
+        I am a passionate web developer focused on responsive and modern UI design. 
+        I have been working as a full-stack developer for 1 years, specializing in frontend development with 
+        <span class="text-slate-900 dark:text-white font-medium">NextJS</span> and 
+        <span class="text-slate-900 dark:text-white font-medium">Angular</span>. 
+        My backend expertise includes <span class="text-slate-900 dark:text-white font-medium">Spring</span>, 
+        along with deep dives into <span class="text-slate-900 dark:text-white font-medium">Blockchain</span> 
+        and <span class="text-slate-900 dark:text-white font-medium">Solidity</span>.
+      </p>
+
+      <div class="grid grid-cols-2 gap-6">
+        <div class="p-6 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-white/5 rounded-2xl shadow-sm">
+          <span class="block text-3xl font-bold text-blue-600 dark:text-blue-400">2024</span>
+          <span class="text-sm font-semibold text-slate-500 dark:text-slate-500 uppercase tracking-wide">Started Journey</span>
+        </div>
+        <div class="p-6 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-white/5 rounded-2xl shadow-sm">
+          <span class="block text-3xl font-bold text-blue-600 dark:text-blue-400">5+</span>
+          <span class="text-sm font-semibold text-slate-500 dark:text-slate-500 uppercase tracking-wide">Projects Built</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="py-24 bg-gray-50 dark:bg-[#0b0f1a]">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-sm font-bold tracking-[0.2em] text-blue-600 uppercase mb-4">Portfolio</h2>
+      <h3 class="text-4xl font-bold">Featured Projects</h3>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10">
+      <div class="group bg-white dark:bg-gray-800 rounded-3xl shadow-xl overflow-hidden hover-lift border border-gray-100 dark:border-gray-700">
+        <div class="overflow-hidden">
+          <img src="project.png" class="h-64 w-full object-cover group-hover:scale-105 transition-transform duration-500">
+        </div>
+        <div class="p-8">
+          <h3 class="font-bold text-2xl mb-3">Project One</h3>
+          <p class="text-gray-600 dark:text-gray-400 mb-6">Modern Website built with HTML & CSS focusing on semantic structure and responsive layouts.</p>
+          <div class="flex items-center justify-between">
+            <div class="flex gap-2">
+              <span class="px-3 py-1 bg-gray-100 dark:bg-gray-700 rounded-lg text-xs font-bold">HTML</span>
+              <span class="px-3 py-1 bg-gray-100 dark:bg-gray-700 rounded-lg text-xs font-bold">CSS</span>
+            </div>
+            <a href="#" class="text-blue-500 font-bold hover:underline"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="group bg-white dark:bg-gray-800 rounded-3xl shadow-xl overflow-hidden hover-lift border border-gray-100 dark:border-gray-700">
+        <div class="overflow-hidden">
+          <img src="project3.png" class="h-64 w-full object-cover group-hover:scale-105 transition-transform duration-500">
+        </div>
+        <div class="p-8">
+          <h3 class="font-bold text-2xl mb-3">Project Two</h3>
+          <p class="text-gray-600 dark:text-gray-400 mb-6">A sleek personal portfolio designed using Tailwind CSS for rapid prototyping and clean UI.</p>
+          <div class="flex items-center justify-between">
+            <div class="flex gap-2">
+              <span class="px-3 py-1 bg-gray-100 dark:bg-gray-700 rounded-lg text-xs font-bold">Tailwind</span>
+              <span class="px-3 py-1 bg-gray-100 dark:bg-gray-700 rounded-lg text-xs font-bold">React</span>
+            </div>
+            <a href="#" class="text-blue-500 font-bold hover:underline"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="py-24 bg-white dark:bg-gray-900">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h3 class="text-4xl font-bold mb-16">Technical Stack</h3>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+      <div class="p-8 bg-gray-50 dark:bg-gray-800 rounded-2xl border border-transparent hover:border-blue-500/50 transition-all">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" class="w-16 mx-auto mb-4" alt="HTML">
+        <p class="font-bold uppercase tracking-widest text-sm">HTML5</p>
+      </div>
+      <div class="p-8 bg-gray-50 dark:bg-gray-800 rounded-2xl border border-transparent hover:border-blue-500/50 transition-all">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" class="w-16 mx-auto mb-4" alt="CSS">
+        <p class="font-bold uppercase tracking-widest text-sm">CSS3</p>
+      </div>
+      <div class="p-8 bg-gray-50 dark:bg-gray-800 rounded-2xl border border-transparent hover:border-blue-500/50 transition-all">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" class="w-16 mx-auto mb-4" alt="JS">
+        <p class="font-bold uppercase tracking-widest text-sm">JavaScript</p>
+      </div>
+      <div class="p-8 bg-gray-50 dark:bg-gray-800 rounded-2xl border border-transparent hover:border-blue-500/50 transition-all">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg" class="w-16 mx-auto mb-4" alt="Tailwind">
+        <p class="font-bold uppercase tracking-widest text-sm">Tailwind</p>
+      </div>
+    </div>
+  </div>
+
+<section id="experience" class="py-24 bg-gray-50 dark:bg-[#0b0f1a] transition-colors duration-500">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-sm font-bold tracking-[0.3em] text-indigo-500 uppercase mb-4">Professional Path</h2>
+      <h3 class="text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white">Experience</h3>
+    </div>
+
+    <div class="relative border-l-2 border-indigo-500/30 ml-4 md:ml-0 md:grid md:grid-cols-2 md:border-none">
+      
+      <div class="relative mb-12 md:mb-0 md:pr-12 md:text-right md:col-start-1">
+        <div class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-indigo-500 shadow-[0_0_15px_rgba(99,102,241,0.5)] md:hidden"></div>
+        
+        <div class="glass p-8 rounded-[2rem] hover:border-indigo-500/50 transition-all duration-300 shadow-xl">
+          <div class="flex items-center justify-between mb-4 md:flex-row-reverse">
+            <span class="text-xs font-bold px-3 py-1 bg-indigo-500/10 text-indigo-500 rounded-full uppercase tracking-wider">
+              2024 — Present
+            </span>
+          </div>
+          <h4 class="text-2xl font-bold text-slate-900 dark:text-white mb-2">Web Developer Intern</h4>
+          <p class="text-indigo-500 font-semibold mb-4 italic">Full-Stack Development</p>
+          
+          <ul class="text-slate-600 dark:text-slate-400 space-y-3 text-sm leading-relaxed md:text-right list-none">
+            <li>Built modern frontends using <span class="text-slate-900 dark:text-slate-200 font-medium">NextJS</span> and <span class="text-slate-900 dark:text-slate-200 font-medium">Angular</span></li>
+            <li>Developed robust backend logic with <span class="text-slate-900 dark:text-slate-200 font-medium">Spring Boot</span></li>
+            <li>Explored <span class="text-slate-900 dark:text-slate-200 font-medium">Blockchain</span> and <span class="text-slate-900 dark:text-slate-200 font-medium">Solidity</span> for secure portals</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hidden md:flex flex-col items-center justify-start relative px-4">
+        <div class="w-1 h-full bg-indigo-500/20 rounded-full"></div>
+        <div class="absolute top-10 w-5 h-5 rounded-full bg-indigo-500 border-4 border-[#0b0f1a] shadow-[0_0_20px_rgba(99,102,241,0.6)]"></div>
+      </div>
+
+      <div class="hidden md:block col-start-2"></div>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="py-24 bg-gray-50 dark:bg-[#0b0f1a]">
+  <div class="max-w-xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <h3 class="text-4xl font-bold mb-4">Get In Touch</h3>
+     <p class="text-gray-600 dark:text-gray-400">
+  Have a question or want to work together? Feel free to reach out to me at 
+  <a href="mailto:seatchamnab@gmail.com" class="relative inline-block group text-blue-600 dark:text-blue-400 font-medium">
+    seatchamnab@gmail.com
+    <span class="absolute left-0 bottom-0 w-0 h-0.5 bg-blue-600 dark:bg-blue-400 transition-all duration-300 group-hover:w-full"></span>
+  </a> 
+  or through the form below.
+</p>
+    </div>
+    
+    <form class="space-y-6">
+      <input class="w-full p-4 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 outline-none focus:ring-2 focus:ring-blue-500 transition-all" placeholder="Your Name">
+      <input class="w-full p-4 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 outline-none focus:ring-2 focus:ring-blue-500 transition-all" placeholder="Email Address">
+      <textarea rows="5" class="w-full p-4 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 outline-none focus:ring-2 focus:ring-blue-500 transition-all" placeholder="Your Message"></textarea>
+      <button class="w-full bg-blue-600 hover:bg-blue-700 text-white p-4 rounded-xl font-bold transition-all transform active:scale-95 shadow-lg shadow-blue-600/20">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer class="bg-white dark:bg-gray-950 text-gray-500 text-center py-12 border-t border-gray-200 dark:border-gray-800">
+  <div class="mb-4">
+    <p class="text-gray-350 dark:text-white font-bold text-xl mb-1">Chamnab Seat</p>
+    <p class="text-sm">Web Developer & Student</p>
+  </div>
+  <p class="text-xs">© 2026 Chamnab Seat. All rights reserved.</p>
+  <p class="text-[10px] mt-4 uppercase tracking-widest opacity-50 italic">Built with HTML, Tailwind CSS, and JavaScript.
+</p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("hidden");
+  }
+  function toggleDark() {
+    document.documentElement.classList.toggle("dark");
+  }
+</script>
+
+</body>
+</html>
